@@ -1,0 +1,14 @@
+{
+  "name": "agent-brief-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that lets an AI coding agent write and check a six-line project brief before it starts work",
+  "type": "module",
+  "bin": { "agent-brief-mcp": "server.mjs" },
+  "main": "server.mjs",
+  "license": "MIT",
+  "author": "Ninja Builder Team (https://ninjabuilder.app)",
+  "homepage": "https://ninjabuilder.app",
+  "repository": { "type": "git", "url": "https://github.com/attila-albert/agent-brief-mcp" },
+  "keywords": ["mcp", "model-context-protocol", "ai-coding-agent", "claude-code", "brief"],
+  "engines": { "node": ">=18" }
+}
